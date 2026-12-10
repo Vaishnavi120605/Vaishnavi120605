@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-labelledby="title desc">
+<title id="title">FlowForge</title>
+<desc id="desc">Smart college task and dependency manager</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171827"/><stop offset="1" stop-color="#65507E"/></linearGradient></defs>
+<rect width="1000" height="130" rx="12" fill="url(#bg)"/>
+<path d="M0 129H1000" stroke="#A78BCA" stroke-width="2"/>
+<text x="500" y="59" text-anchor="middle" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="4">FLOWFORGE</text>
+<text x="500" y="91" text-anchor="middle" fill="#E4DAEF" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">SMART COLLEGE TASK &amp; DEPENDENCY MANAGER</text>
+</svg>
