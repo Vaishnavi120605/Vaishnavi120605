@@ -48,7 +48,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Vaishnavi120605/Kanban-board"><img src="https://capsule-render.vercel.app/api?type=rect&amp;height=90&amp;color=0:171827,100:65507E&amp;text=FLOWFORGE&amp;fontColor=F8FAFC&amp;fontSize=28&amp;fontAlignY=50&amp;desc=SMART%20COLLEGE%20TASK%20%26%20DEPENDENCY%20MANAGER&amp;descSize=11&amp;descAlignY=78" width="100%" alt="FlowForge — Smart college task and dependency manager" /></a>
+<a href="https://github.com/Vaishnavi120605/Kanban-board"><img src="https://raw.githubusercontent.com/Vaishnavi120605/Vaishnavi120605/main/assets/flowforge.svg" width="1000" height="130" alt="FlowForge — Smart college task and dependency manager" /></a>
 
 </div>
 
